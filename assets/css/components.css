@@ -1,0 +1,19 @@
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  padding: 12px 26px;
+  border: none;
+  cursor: pointer;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.product-card {
+  border: 1px solid #eee;
+  padding: 16px;
+  text-align: center;
+}
